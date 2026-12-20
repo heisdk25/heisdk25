@@ -1,45 +1,30 @@
-# Dikesh Patel — AI/ML • Robotics • Design • Code
+![Dikesh Patel](https://capsule-render.vercel.app/api?type=waving&color=0:6C4DFF,100:00D9C0&height=180&section=header&text=Dikesh%20Patel&fontSize=42&fontColor=ffffff&animation=fadeIn)
 
-> *"Code like a Hacker. Think like a Scientist. Design like an Artist."*
+![AI, robotics and design](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=AB7DF8&width=600&lines=AI+%2F+ML+%2B+Robotics;Design+%2B+Code)
 
----
+# DIKESH PATEL
 
-## 👤 About Me
-I’m a Computer Science & Engineering (AI) student at **CSVTU**, passionate about building solutions at the intersection of **AI/ML, Robotics, Algorithms, and Design**.
+AI/ML · ROBOTICS · DESIGN
 
-- **Name:** Dikesh Patel  
-- **Degree:** B.Tech CSE (AI)  
-- **Focus Areas:** AI/ML, Data Science, Robotics, DSA, UI/UX  
-- **Tools:** C++, Python, Figma, Photoshop, ROS, Git
+Third-year B.Tech (Honors) CSE (AI) student at CSVTU, Bhilai. I build at the intersection of AI, robotics and design. Research intern at NIT Raipur, co-developing MIS-Net for land-subsidence forecasting with Sentinel-1 InSAR and weather data (held-out RMSE 0.1034 mm, R² 0.9755). Open to AI/ML, computer vision and robotics roles.
 
----
+## 01 / RESEARCH & EXPERIENCE
 
-## 🛠 Tech Stack
-| Programming | AI/ML | Robotics | Design | Tools |
-|-------------|-------|----------|--------|-------|
-| C++, C, Python, Shell | Pandas, NumPy | ROS, Arduino, IoT | Figma, Photoshop, Illustrator | GitHub, Linux, VSCode |
+At NIT Raipur CSE, I work with Dr. J. K. Naik on MIS-Net, combining a ResNet-style encoder, variable selection, ConvLSTM and a dual-head decoder. My biomedical engineering traineeship with Dr. Saurabh Kumar involved a Random Positioning Machine database and an AI pipeline using SVM, Random Forest, KNN and ANN.
 
----
+## 02 / SELECTED BUILDS
 
-## 📊 Progress & Stats
+Line-following robot and wireless RC car; breast cancer classifier (96% test accuracy, 1.00 malignant precision); housing price predictor (about 30% RMSE reduction); heart disease and diabetes prediction tools (81.97% and 77.27% test accuracy).
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dksg07&show_icons=true&theme=github_dark&hide_border=true" width="48%">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dksg07&theme=github_dark&hide_border=true" width="48%">
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dksg07&layout=compact&theme=github_dark&hide_border=true&langs_count=6" width="48%">
-</p>
+## 03 / TOOLKIT
 
----
+Python, C, C++ · PyTorch, TensorFlow, Keras, scikit-learn, XGBoost · pandas, NumPy, Matplotlib, GeoPandas, Rasterio, h5py, InSAR, MintPy · Arduino, sensors, motors, circuits · Figma, Canva, Affinity, Adobe Suite, Blender, Git, Jupyter and Google Colab.
 
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/dksg07)  
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thedikesh@gmail.com)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/dksg07)  
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/dksg07)
+## 04 / LEADERSHIP & ACHIEVEMENTS
 
----
+Head of Technical Council at Programmers' Paradise Technical Society (2026–present); Tech Lead for Kaushalya 2.0; founding member, robotics core member and graphic designer at Nextronix Robotics Club (2024–2025). Lenovo LEAP finalist (7th); finalist at MUJ HackX, Navonmesh 2.0 and HackBios.
 
-⭐ *Always open for collaborations on AI/ML, Robotics, and Design projects.*
+## 05 / EDUCATION & CONNECT
+
+CSVTU Bhilai · B.Tech (Honors) CSE (AI), 2024–2028 · Fourth-semester SPI 8.62/10 · Rank 10 of 142. Kendriya Vidyalaya Raigarh (CBSE), 2023 · XII PCM 88% · X 94.6%. Email: thedikesh@gmail.com · LinkedIn: https://linkedin.com/in/dksg07 · GitHub: https://github.com/heisdk25
