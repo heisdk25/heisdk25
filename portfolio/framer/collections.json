@@ -1,0 +1,307 @@
+[
+  {
+    "id": "tbUMVO_dI",
+    "type": "CollectionNode",
+    "name": "Projects",
+    "$groundNodeId": "tbUMVO_dI",
+    "$itemCount": 4,
+    "$parentId": "contentManagement",
+    "$scopeId": "contentManagement",
+    "variables": [
+      {
+        "id": "pEU6avH4D",
+        "initialValue": "",
+        "name": "Title",
+        "type": "string"
+      },
+      {
+        "id": "myrsXYh9u",
+        "initialValue": "",
+        "associatedStringVariable": "pEU6avH4D",
+        "name": "Slug",
+        "type": "slug"
+      },
+      {
+        "id": "uKJaFSG6k",
+        "initialValue": "",
+        "name": "Category",
+        "type": "string"
+      },
+      {
+        "id": "C43Mo0YsS",
+        "name": "Image",
+        "type": "image"
+      },
+      {
+        "type": "string",
+        "name": "Summary",
+        "initialValue": "",
+        "options": {
+          "displayTextArea": true
+        },
+        "id": "jSlJF_xuE"
+      }
+    ],
+    "visible": false,
+    "children": [
+      {
+        "id": "nC2ZRzj9x",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "tbUMVO_dI",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__pEU6avH4D": "MIS-Net",
+        "$control__myrsXYh9u": "projects-0",
+        "$control__uKJaFSG6k": "01    /    DEEP LEARNING     +     GEOSPATIAL AI",
+        "$control__C43Mo0YsS": {
+          "src": "data:framer/asset-reference,MlWu61M0K3d6mD5OTqho9RzfUTM.webp?originalFilename=diagram0.webp&width=1080&height=624",
+          "alt": "Contour lines and a survey point illustrating how ground displacement varies across a landscape."
+        },
+        "$control__jSlJF_xuE": "At NIT Raipur, I helped build a model that combines 109 Sentinel-1 radar maps with weather data to forecast land subsidence in Howrah. On a held-out period, it achieved an R² of 0.9755.",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "id": "sumCvvZLY",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "tbUMVO_dI",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__pEU6avH4D": "Line-following robot",
+        "$control__myrsXYh9u": "projects-1",
+        "$control__uKJaFSG6k": "02    /    ROBOTICS     +     ELECTRONICS",
+        "$control__C43Mo0YsS": {
+          "src": "data:framer/asset-reference,tY8bTTZJdypXqzelNtTizatmzhI.png?originalFilename=scheme1.png&width=1080&height=624",
+          "alt": "Top view of a two-wheel robot following a curved black track."
+        },
+        "$control__jSlJF_xuE": "I built the chassis and motor drive, then wrote the steering logic. The robot reads its sensors and adjusts the motors to stay on a marked track.",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "id": "vaCBiSqXa",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "tbUMVO_dI",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__pEU6avH4D": "Simulated microgravity",
+        "$control__myrsXYh9u": "simulated-microgravity",
+        "$control__uKJaFSG6k": "03    /    MACHINE LEARNING     +     BIOMEDICAL ENGINEERING",
+        "$control__C43Mo0YsS": {
+          "src": "data:framer/asset-reference,bsIC15sVN6q7rB6S5iN1omeAxk.svg?originalFilename=imported.svg&width=900&height=520",
+          "alt": "A sample at the centre of a two-axis rotating frame."
+        },
+        "$control__jSlJF_xuE": "I organised experimental data from a Random Positioning Machine at NIT Raipur and built a pipeline to compare SVM, random forest, KNN and neural network models.",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "id": "jecgSCGfl",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "tbUMVO_dI",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__pEU6avH4D": "Housing price predictor",
+        "$control__myrsXYh9u": "housing-price-predictor",
+        "$control__uKJaFSG6k": "04    /    PYTHON     +     SCIKIT-LEARN",
+        "$control__C43Mo0YsS": {
+          "src": "data:framer/asset-reference,PSEJT6A0ZxMtSXWmZK96y6c.png?originalFilename=scheme3.png&width=1080&height=624",
+          "alt": "Axonometric drawing of houses on a modular street grid."
+        },
+        "$control__jSlJF_xuE": "I compared regression models and tuned them with GridSearchCV. The final model reduced root mean squared error by about 30% compared with the baseline.",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ],
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "HQYYP28ir",
+    "type": "CollectionNode",
+    "name": "Photography",
+    "$groundNodeId": "HQYYP28ir",
+    "$itemCount": 2,
+    "$parentId": "contentManagement",
+    "$scopeId": "contentManagement",
+    "variables": [
+      {
+        "id": "RluhqmL6t",
+        "initialValue": "",
+        "name": "Title",
+        "type": "string"
+      },
+      {
+        "id": "J9zOZwwBF",
+        "initialValue": "",
+        "associatedStringVariable": "RluhqmL6t",
+        "name": "Slug",
+        "type": "slug"
+      },
+      {
+        "id": "hGzbo6Qn8",
+        "initialValue": "",
+        "name": "Category",
+        "type": "string"
+      },
+      {
+        "id": "eZij3YAdH",
+        "name": "Image",
+        "type": "image"
+      }
+    ],
+    "visible": false,
+    "children": [
+      {
+        "id": "VyeZFdn5a",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "HQYYP28ir",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__RluhqmL6t": "The robotics session",
+        "$control__J9zOZwwBF": "photography-0",
+        "$control__hGzbo6Qn8": "NEXTRONIX    /    DECEMBER 2024",
+        "$control__eZij3YAdH": {
+          "src": "data:framer/asset-reference,Nt5XlnfZiLdXoy9C11nSuZOlam0.jpg?originalFilename=nextronix-talk.jpg&width=1400&height=1050",
+          "alt": "A presenter talks about drones to the audience in the CSVTU lecture hall."
+        },
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "id": "RYor2__73",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "HQYYP28ir",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__RluhqmL6t": "A full house",
+        "$control__J9zOZwwBF": "photography-1",
+        "$control__hGzbo6Qn8": "NEXTRONIX    /    DECEMBER 2024",
+        "$control__eZij3YAdH": {
+          "src": "data:framer/asset-reference,zEYaSLDjsmj345d7zpbwW79IJlk.jpg?originalFilename=nextronix-audience.jpg&width=1400&height=1038",
+          "alt": "Students gather between the rows of seats at a Nextronix event."
+        },
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ],
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "C8dg7yNHC",
+    "type": "CollectionNode",
+    "name": "Design",
+    "$groundNodeId": "C8dg7yNHC",
+    "$itemCount": 2,
+    "$parentId": "contentManagement",
+    "$scopeId": "contentManagement",
+    "variables": [
+      {
+        "id": "EkymlkxmN",
+        "initialValue": "",
+        "name": "Title",
+        "type": "string"
+      },
+      {
+        "id": "oBT_fiFg4",
+        "initialValue": "",
+        "associatedStringVariable": "EkymlkxmN",
+        "name": "Slug",
+        "type": "slug"
+      },
+      {
+        "id": "zURFS5DJD",
+        "initialValue": "",
+        "name": "Category",
+        "type": "string"
+      },
+      {
+        "id": "MImtHzQm5",
+        "name": "Image",
+        "type": "image"
+      }
+    ],
+    "visible": false,
+    "children": [
+      {
+        "id": "ir7yTE0Nm",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "C8dg7yNHC",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__EkymlkxmN": "Coming soon",
+        "$control__oBT_fiFg4": "design-0",
+        "$control__zURFS5DJD": "01    /    DESIGN",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      },
+      {
+        "id": "i3ho1YcWb",
+        "type": "CollectionItemNode",
+        "$groundNodeId": "C8dg7yNHC",
+        "$scopeId": "contentManagement",
+        "name": null,
+        "visible": false,
+        "$control__EkymlkxmN": "Coming soon",
+        "$control__oBT_fiFg4": "design-1",
+        "$control__zURFS5DJD": "02    /    DESIGN",
+        "$rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        }
+      }
+    ],
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  }
+]

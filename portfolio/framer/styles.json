@@ -1,0 +1,300 @@
+[
+  {
+    "id": "gNAFZD4bH",
+    "type": "ColorStyleTokenNode",
+    "name": "Ink",
+    "$parentId": "colorStyles",
+    "light": "#090909",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "FLwMPIXE2",
+    "type": "ColorStyleTokenNode",
+    "name": "Paper",
+    "$parentId": "colorStyles",
+    "light": "#fffce1",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "FohtmCjDD",
+    "type": "ColorStyleTokenNode",
+    "name": "Muted",
+    "$parentId": "colorStyles",
+    "light": "#afb4a7",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "uWrUOyHJ0",
+    "type": "ColorStyleTokenNode",
+    "name": "Yellow",
+    "$parentId": "colorStyles",
+    "light": "#f7ff00",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "W0WfsWpvG",
+    "type": "ColorStyleTokenNode",
+    "name": "Blue",
+    "$parentId": "colorStyles",
+    "light": "#4285f4",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "roeiV6sU2",
+    "type": "ColorStyleTokenNode",
+    "name": "Red",
+    "$parentId": "colorStyles",
+    "light": "#ea4335",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "PGI9u3Van",
+    "type": "ColorStyleTokenNode",
+    "name": "Green",
+    "$parentId": "colorStyles",
+    "light": "#34a853",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "UABYv5BR4",
+    "type": "TextStylePresetNode",
+    "name": "Body",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "0px",
+        "fontSize": "16px",
+        "letterSpacing": "-0.02em",
+        "lineHeight": "1.42em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Inter",
+    "fontSize": "16px",
+    "fontStyle": "normal",
+    "fontWeight": 400,
+    "letterSpacing": "-0.02em",
+    "lineHeight": "1.42em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textAlignment": "start",
+    "textColor": "var(--token-FLwMPIXE2)",
+    "textDecoration": "none",
+    "textStrokeColor": "initial",
+    "textStrokeWidth": "initial",
+    "textTransform": "none",
+    "paragraphSpacing": 20,
+    "tag": "p",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "nmvxUGrN6",
+    "type": "TextStylePresetNode",
+    "name": "Caption",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "0px",
+        "fontSize": "12px",
+        "letterSpacing": "-0.02em",
+        "lineHeight": "1.2em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Inter",
+    "fontSize": "12px",
+    "fontStyle": "normal",
+    "fontWeight": 500,
+    "letterSpacing": "-0.02em",
+    "lineHeight": "1.2em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textAlignment": "start",
+    "textColor": "var(--token-FohtmCjDD)",
+    "textDecoration": "none",
+    "textStrokeColor": "initial",
+    "textStrokeWidth": "initial",
+    "textTransform": "none",
+    "paragraphSpacing": 20,
+    "tag": "p",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "jPgLcnPoD",
+    "type": "TextStylePresetNode",
+    "name": "Heading",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "82px",
+        "letterSpacing": "-0.065em",
+        "lineHeight": "1.04em",
+        "paragraphSpacing": "20px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "60px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "1.06em",
+        "paragraphSpacing": "20px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "41px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "1.08em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Inter",
+    "fontSize": 82,
+    "fontStyle": "normal",
+    "fontWeight": 600,
+    "letterSpacing": "-0.065em",
+    "lineHeight": "1.04em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textAlignment": "start",
+    "textColor": "var(--token-FLwMPIXE2)",
+    "textDecoration": "none",
+    "textStrokeColor": "initial",
+    "textStrokeWidth": "initial",
+    "textTransform": "none",
+    "paragraphSpacing": 20,
+    "tag": "h2",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  },
+  {
+    "id": "igIWIBfcf",
+    "type": "TextStylePresetNode",
+    "name": "Gothic",
+    "$parentId": "presets",
+    "breakpoint": {
+      "default": {
+        "minWidth": "1200px",
+        "fontSize": "64px",
+        "letterSpacing": "-0.06em",
+        "lineHeight": "1.06em",
+        "paragraphSpacing": "20px"
+      },
+      "medium": {
+        "minWidth": "810px",
+        "fontSize": "49px",
+        "letterSpacing": "-0.055em",
+        "lineHeight": "1.06em",
+        "paragraphSpacing": "20px"
+      },
+      "small": {
+        "minWidth": "0px",
+        "fontSize": "34px",
+        "letterSpacing": "-0.05em",
+        "lineHeight": "1.1em",
+        "paragraphSpacing": "20px"
+      }
+    },
+    "fontName": "Inter",
+    "fontSize": 64,
+    "fontStyle": "normal",
+    "fontWeight": 600,
+    "letterSpacing": "-0.06em",
+    "lineHeight": "1.06em",
+    "openTypeFontFeatures": {
+      "blwf": "on",
+      "cv03": "on",
+      "cv04": "on",
+      "cv09": "on",
+      "cv11": "on"
+    },
+    "textAlignment": "start",
+    "textColor": "var(--token-uWrUOyHJ0)",
+    "textDecoration": "none",
+    "textStrokeColor": "initial",
+    "textStrokeWidth": "initial",
+    "textTransform": "none",
+    "paragraphSpacing": 20,
+    "tag": "h2",
+    "visible": false,
+    "$rect": {
+      "x": 0,
+      "y": 0,
+      "width": 0,
+      "height": 0
+    }
+  }
+]
